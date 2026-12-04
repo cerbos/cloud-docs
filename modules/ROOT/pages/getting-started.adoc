@@ -4,7 +4,7 @@
 
 * A set of Cerbos policies. An example set of policies are avaliable at https://github.com/cerbos/example-cerbos-policy-repository.
 
-* Cerbos version 0.45.1 or higher.
+* Cerbos version 0.48.0 or higher.
 
 * Outbound internet access from your Cerbos instances so that they can connect to Cerbos Hub to fetch bundle updates and, if enabled, upload audit logs.
 
