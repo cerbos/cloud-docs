@@ -1,5 +1,45 @@
 = Release notes
 
+== 2026-11-25
+
+[#_2026_11_25]
+
+=== Redesigned email verification page
+
+[#_redesigned_email_verification_page]
+
+The page that opens when you follow the link in a verification email now matches the <<_redesigned_sign_in_pages,redesigned sign-in pages>>. It tells you whether your email address was verified, had already been verified, or could not be verified because the link is invalid or has expired. It also links back to Cerbos Hub so you can sign in.
+
+== 2026-11-24
+
+[#_2026_11_24]
+
+=== Fix for row menus closing on the Builds tab
+
+[#_builds_tab_menu_fix]
+
+Fixed an issue where the actions menu on a row of the xref:deployments.adoc#_deployed_versions[*Deployed versions*] table closed by itself within a few seconds of opening it. The menu now stays open until you choose an action or close it.
+
+== 2026-11-17
+
+[#_2026_11_17]
+
+=== Builds with policy loading errors are marked as failed
+
+[#_build_loading_errors_fix]
+
+Fixed an issue where a build whose policies contained errors such as duplicate policy definitions or a missing import was not marked as failed. These builds now fail and list the errors in the xref:deployments.adoc#_compile_and_test_stages[compile stage] of the build details page.
+
+== 2026-11-16
+
+[#_2026_11_16]
+
+=== Audit log table improvements
+
+[#_audit_log_table_improvements]
+
+The xref:audit-log-collection.adoc#_accessing_the_logs[audit log] tables are more reliable when you browse large numbers of entries. Rows no longer disappear and reappear while newer entries load, and your scroll position stays put when new entries are added at the top. Placeholder rows appear while you scroll quickly through the log, and if entries fail to load the error is shown in the table rather than replacing the whole page.
+
 == 2026-11-12
 
 [#_2026_11_12]
@@ -15,6 +55,18 @@ You can now require sign-off before a new policy build goes live on a deployment
 [#_playground_list_source]
 
 Cards on the *Playgrounds* page now show whether a playground was xref:playground.adoc#_creating_a_playground[created from] a policy store, a deployment, a build or another playground. As in the playground header, the source links to that store, deployment, build or playground, and a playground created from a deployment lists the policy stores it was populated from.
+
+=== Redesigned Members page
+
+[#_redesigned_members_page]
+
+The organization *Members* page now lists everyone in a table showing their organization roles and the workspaces they can access. Search by name or email, and filter by role or by invitation status to find pending and expired invitations. Select *Manage access* on a member to change their organization roles and their xref:user-management.adoc#_workspace_roles[roles in each workspace], remove them from the organization, or revoke their invitation. Role changes are saved as soon as you make them, and Cerbos Hub asks you to confirm before you lower your own access.
+
+=== Other sign-in options when accepting an invitation
+
+[#_invitation_sign_in_options]
+
+When you accept an invitation to Cerbos Hub and reach the password step of signing in or creating an account, the page now offers *Continue with GitHub* and *Continue with Google* as well. You can join with whichever account you prefer.
 
 == 2026-11-05
 
