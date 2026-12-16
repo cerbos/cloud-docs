@@ -1,5 +1,15 @@
 = Release notes
 
+== 2026-12-10
+
+[#_2026_12_10]
+
+=== Minimum supported PDP version is now 0.48.0
+
+[#_minimum_pdp_version_0_48_0]
+
+Cerbos Hub now xref:getting-started.adoc#_prerequisites[requires] Cerbos PDP version 0.48.0 or higher. PDPs running an earlier version no longer receive policy updates from Cerbos Hub. If you run an earlier version, upgrade to continue receiving new policy builds.
+
 == 2026-11-12
 
 [#_2026_11_12]
